@@ -1,0 +1,210 @@
+body{
+    font-family:Roboto;
+    box-sizing: border-box;
+}
+
+
+
+
+/* Κοινός γονέας: δίνει το σκούρο φόντο σε όλο το πλάτος της οθόνης */
+header {
+  background-color: #1F2937;
+  padding-bottom: 80px;
+}
+
+/* 1. Πάνω μπάρα (Navbar): ίδιο πλάτος (1040px) & κεντράρισμα */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 900;
+  color: #F9FAF8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #E5E7EB;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* 2. Κάτω μέρος (Hero): ακριβώς το ίδιο max-width (1040px) & margin: 0 auto
+   για να ευθυγραμμίζονται οι άκρες του με το Logo και τα Links */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+  max-width: 1040px;
+  margin: 60px auto 0 auto;
+  color: #E5E7EB;
+  font-size: 18px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #F9FAF8;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.hero-button {
+  background-color: #3882F6;
+  color: #F9FAF8;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 32px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 16px;
+  cursor: pointer;
+}
+
+.hero-image {
+  flex: 1;
+  background-color: #6D747D;
+  height: 240px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section1{
+    height: 400px;
+    width: 100%;
+}
+.section1 p{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: bold;
+    text-align: center;
+}
+
+.section1-container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.section1-item{
+    background-color: #E5E7EB;
+    height: 150px;
+    width: 150px;
+    margin: 20px;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid blue;
+    
+}
+
+.section1-item p{
+    font-size: 18px;
+    color: #1F2937;
+    font-weight: 400;
+    margin-top: 180px;
+}
+
+.section2{
+    height: 400px;
+    width: 100%;
+    background-color: #E5E7EB;
+    color: #E5E7EB;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section2 div{
+    width:850px;
+    
+    
+}
+
+.section2 p{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    text-align: left;
+    font-style: italic;
+
+}
+
+.section2 span{
+    font-size: 12px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: right;
+    display: block;
+    
+}
+
+.section3-container{
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100px;
+    width:70%;
+    background-color: blue;
+    margin-top: 100px;
+    margin-left: 200px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+
+.section3{
+    height: 200px;
+    width: 100%;
+}
+
+.section3-item p{
+    font-size: 18px;
+    color: white;
+    font-weight: 400;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+
+.section3-item span{
+    color: white;
+    text-align: left;
+    font-size: 12px;
+}
+
+.section3-item button{
+    background-color: blue;
+    height:30px;
+    width: 70px;
+    margin: 20px;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid white;
+    color: white;
+    cursor: pointer;
+}
+
+.footer{
+    height: 70px;
+    width: 100%;
+    background-color: #1F2937;
+    color: #E5E7EB;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
